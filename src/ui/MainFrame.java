@@ -1,18 +1,17 @@
 package ui;
 
-import logic.BenchmarkService;
-import logic.DatasetRepository;
-import model.BenchmarkResult;
-import model.Transaction;
-
-import javax.swing.*;
-import javax.swing.border.EmptyBorder;
-import javax.swing.border.TitledBorder;
-import javax.swing.table.DefaultTableModel;
 import java.awt.*;
 import java.io.File;
 import java.util.ArrayList;
 import java.util.List;
+import javax.swing.*;
+import javax.swing.border.EmptyBorder;
+import javax.swing.border.TitledBorder;
+import javax.swing.table.DefaultTableModel;
+import logic.BenchmarkService;
+import logic.DatasetRepository;
+import model.BenchmarkResult;
+import model.Transaction;
 
 public class MainFrame extends JFrame {
 
@@ -32,7 +31,7 @@ public class MainFrame extends JFrame {
         this.repository = repository;
         this.benchmarkService = benchmarkService;
 
-        setTitle("Analisis Kompleksitas Algoritma - Merge Sort (Credit Card Fraud Dataset)");
+        setTitle("Merge Sort (Credit Card Fraud Dataset)");
         setSize(1200, 760);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
@@ -88,13 +87,13 @@ public class MainFrame extends JFrame {
         gbc.gridx = 0; gbc.gridy = 2;
         controlPanel.add(new JLabel("Input Size N (pisahkan koma):"), gbc);
 
-        txtInputSizes = new JTextField("10, 100, 1000, 5000, 10000, 50000, 100000");
+        txtInputSizes = new JTextField("");
         gbc.gridx = 1; gbc.gridwidth = 2;
         controlPanel.add(txtInputSizes, gbc);
 
         JButton btnRunBenchmark = new JButton("Jalankan Pengujian");
         btnRunBenchmark.setBackground(new Color(34, 139, 34));
-        btnRunBenchmark.setForeground(Color.WHITE);
+        btnRunBenchmark.setForeground(Color.BLUE);
         btnRunBenchmark.setFont(new Font("SansSerif", Font.BOLD, 12));
         gbc.gridx = 3; gbc.gridwidth = 1;
         controlPanel.add(btnRunBenchmark, gbc);
@@ -131,7 +130,7 @@ public class MainFrame extends JFrame {
         centerSplit.setLeftComponent(leftTabs);
 
         graphPanel = new GraphPanel();
-        graphPanel.setBorder(new TitledBorder("Visualisasi Grafik Running Time (ms) vs Input Size (N)"));
+        graphPanel.setBorder(new TitledBorder("Grafik Running Time (ms)"));
         centerSplit.setRightComponent(graphPanel);
 
         mainPanel.add(centerSplit, BorderLayout.CENTER);

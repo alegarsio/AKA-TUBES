@@ -1,14 +1,13 @@
 package ui;
 
-import model.BenchmarkResult;
-
-import javax.swing.*;
 import java.awt.*;
 import java.awt.geom.Ellipse2D;
 import java.awt.geom.Line2D;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
+import javax.swing.*;
+import model.BenchmarkResult;
 
 public class GraphPanel extends JPanel {
 
@@ -53,7 +52,7 @@ public class GraphPanel extends JPanel {
 
         if (results.isEmpty()) {
             g2.setColor(Color.GRAY);
-            g2.drawString("Belum ada data. Klik 'Jalankan Pengujian' untuk menampilkan grafik.", padLeft + 40, padTop + plotH / 2);
+            g2.drawString("Belum ada data", padLeft + 40, padTop + plotH / 2);
             return;
         }
 
