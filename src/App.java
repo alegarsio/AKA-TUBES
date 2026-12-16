@@ -11,11 +11,9 @@ public class App {
                 UIManager.setLookAndFeel(UIManager.getSystemLookAndFeelClassName());
             } catch (Exception ignored) {}
 
-            // Inisialisasi Logic Layer
             DatasetRepository repository = new DatasetRepository();
             BenchmarkService benchmarkService = new BenchmarkService(repository);
 
-            // Inisialisasi UI Layer dengan Dependency Injection
             MainFrame mainFrame = new MainFrame(repository, benchmarkService);
             mainFrame.setVisible(true);
         });
