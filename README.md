@@ -2,6 +2,26 @@
 
 Aplikasi Java untuk membandingkan performa algoritma **Merge Sort Iteratif (Bottom-Up)** dan **Merge Sort Rekursif (Top-Down)** dalam mengurutkan data transaksi berdasarkan nominal (`amount`) secara ascending.
 
+## Anggota
+<table border="1" cellspacing="0" cellpadding="8">
+  <thead>
+    <tr>
+      <th>Nama</th>
+      <th>NIM</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Alegrarsio Gifta Lesmana</td>
+      <td>103012680044</td>
+    </tr>
+    <tr>
+      <td>Bagas Aldianata</td>
+      <td>103012680043</td>
+    </tr>
+  </tbody>
+</table>
+
 ## Fitur
 
 - Memuat dataset transaksi dari CSV Kaggle.
@@ -150,6 +170,17 @@ Untuk Merge Sort standar, jumlah pekerjaan pada setiap level merge tetap linear 
 > Catatan: \(C(n)\) di atas menyatakan pertumbuhan jumlah operasi dasar secara asimtotik. Untuk kasus terburuk, jika \(n\) merupakan pangkat dua dan yang dihitung hanya perbandingan antarelemen, jumlah perbandingannya adalah \(n\log_2 n - n + 1\). Jumlah operasi aktual dapat berbeda bergantung pada data dan jumlah elemen.
 
 ---
+
+## User Interface
+### Tampilan Awal Aplikasi
+Menampilkan antarmuka utama aplikasi saat pertama kali dibuka. Penggna dapat memuat file dataset, memilih kode algoritma (Iteratif/Rekursif/Keduanya), menentukan Skenario Kasus, serta memasukkan ukuran input (N) sebelum menjalankan pengujian.
+
+![Tampilan Awal Aplikasi](src/screenshot/homepage.png)
+
+### Hasil Pengujian dan Visualisasi Grafik
+Menampilkan hasil perbandingan performa algoritma Merge Sort Iteratif (Bottom-Up) dan Rekursif (Top-Down) menggunakan dataset untuk ukuran input N = 1, 10, 100, 500, 1000, 10000 dalam bentuk table perbandingan dan grafik running time.
+
+![Hasil Pengujian dan Visualisasi Grafik](src/screenshot/hasilpengujian.png)
 
 ## Menjalankan Aplikasi
 
