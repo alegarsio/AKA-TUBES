@@ -189,7 +189,7 @@ Menampilkan hasil perbandingan performa algoritma Merge Sort Iteratif (Bottom-Up
 Jalankan:
 
 ```text
-Build_and_Run.bat
+cd /src && javac App.java
 ```
 
 Script tersebut digunakan untuk mengompilasi dan menjalankan `FraudMergeSortApp.jar`.
@@ -199,8 +199,7 @@ Script tersebut digunakan untuk mengompilasi dan menjalankan `FraudMergeSortApp.
 Jalankan perintah berikut dari terminal:
 
 ```bash
-chmod +x build_and_run.sh
-./build_and_run.sh
+cd /src && javac App.java
 ```
 
 ---
